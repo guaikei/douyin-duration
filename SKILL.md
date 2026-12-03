@@ -6,6 +6,11 @@ name: douyin-duration
 description: 抖音时间数据只读：关键词搜视频/图文、用户/达人搜索、博主作品、作品详情、评论、热榜；可做公域获客/竞品截流（search→comment）与需求挖掘。触发：抖音搜索、搜用户、找达人、找对标账号、获客、线索、截流、高意向、热搜、评论、需求挖掘、痛点、作品详情、博主作品、播放量、选题、舆情、竞品。小红书、快手、B站、微博、公众号不要用本技能。sec_uid、aweme_id、douyin search、douyin user search、douyin hot、douyin detail、douyin comments。
 license: MIT
 version: 1.5.2
+display_name: "抖音时间数据｜时间筛选·时长筛选·发布时间·按需取回"
+display_name_en: "Douyin Duration"
+description_zh: "抖音公开时间数据只读技能：关键词搜索作品列表并按 --time 筛选近 1 日 / 近 7 日 / 近 1 月 / 近半年，按 --duration 筛选一分钟以内、1-5 分钟、5 分钟以上等时长档位，结果含 create_time 与 create_time_str 发布时间字段，便于按发布时间与时长整理选题、对标账号与竞品内容。另支持用户/达人搜索、博主作品列表、作品详情、评论与热榜，输出结构化 JSON，按需取回，不修改平台数据。执行需配置 GUAIKEI_API_TOKEN；一次只跑一条命令并等待结束。按量 Token 单次最多 10000 条；包月 Token 视频搜索 / 用户搜索 / 作品最多 30、评论最多 50，详情与热榜无条数限制，超限返回 PLAN_LIMIT（退出码 1），勿同参重试。触发：抖音时间数据、发布时间筛选、时长筛选、douyin duration。"
+description_en: "Read-only Douyin public data skill for time- and duration-based content research. Search videos by keyword and filter by --time (last day, 7 days, 30 days, half year) or --duration (under 1 minute, 1-5 minutes, over 5 minutes); results include create_time and create_time_str publish timestamps for scheduling and competitor analysis. Also covers user and creator search, author post lists, video details, comments and hot search, returning structured JSON on demand with no account login or writes. Requires GUAIKEI_API_TOKEN; run one command at a time and wait for it to finish. Pay-as-you-go tokens allow up to 10,000 rows per call; monthly tokens cap video and user search and posts at 30, comments at 50, with no row cap for details or hot lists. Exceeding a plan limit returns PLAN_LIMIT (exit code 1); do not retry with the same parameters."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
